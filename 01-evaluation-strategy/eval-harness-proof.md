@@ -6,18 +6,22 @@
 
 ## Version A output
 
-_Paste the output from the Version A chat._
+* **Social Media:** Engagement rose 25% month-over-month, driven by the new content calendar and paid ad experiments.
+* **Newsletter:** Open rates fell from 42% to 35%; new subject line tests begin next week.
+* **Product Video & Tracking:** Video launch is delayed to November pending legal approval (creative is ready), and all campaign tracking links must be finalized by Friday.
 
 ## Version B output
 
-_Paste the output from the Version B chat._
+The Q4 marketing campaign is gaining strong momentum, highlighted by a 25% month-over-month surge in social media engagement driven by our refreshed content calendar and paid ad experiments. While our newsletter open rate dipped from 42% to 35% and the product video launch has shifted to November pending legal sign-off, the team is proactively addressing both areas. All video creative assets are complete and ready for rollout, and we will begin testing new newsletter subject lines next week to boost open rates. In the immediate term, the team is finalizing all campaign tracking links by this Friday to ensure accurate performance measurement.
 
 ## Judge scores
 
-_Which model judged them, then the judge's reply:_
-_Version A: 1 or 0, one-sentence reason_
-_Version B: 1 or 0, one-sentence reason_
+Original Model:  Gemini Hydrogen; Judge Model:  Opus 5.5 
+Version A: 1, it keeps every key fact (the 25% social gain, the open-rate drop and subject-line test, the November video delay with creative ready, and the Friday tracking-link deadline) in tight bullets without adding anything.
+
+Version B: 0, it is wordy and adds framing the email doesn't support, such as "strong momentum," "proactively addressing," and "ensure accurate performance measurement."
 
 ## Do you agree with the judge?
 
-_One line per version: agree or disagree, and why._
+Version A:  Accurate.  Agree it is a 1
+Version B:  Agree it is a zero.  Reached conclusions of "proactively addressing " that had no basis in the email
