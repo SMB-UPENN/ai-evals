@@ -17,6 +17,7 @@ The Q4 marketing campaign is gaining strong momentum, highlighted by a 25% month
 ## Judge scores
 
 Original Model:  Gemini Hydrogen; Judge Model:  Opus 5.5 
+
 Version A: 1, it keeps every key fact (the 25% social gain, the open-rate drop and subject-line test, the November video delay with creative ready, and the Friday tracking-link deadline) in tight bullets without adding anything.
 
 Version B: 0, it is wordy and adds framing the email doesn't support, such as "strong momentum," "proactively addressing," and "ensure accurate performance measurement."
@@ -24,4 +25,5 @@ Version B: 0, it is wordy and adds framing the email doesn't support, such as "s
 ## Do you agree with the judge?
 
 Version A:  Accurate.  Agree it is a 1
+
 Version B:  Agree it is a zero.  Reached conclusions of "proactively addressing " that had no basis in the email
