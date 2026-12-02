@@ -12,24 +12,27 @@
 
 ## 2. Measurements, The Execution
 
-**User promise.** For VP-level strategists and product leaders, Ascend IQ promises fast and accurate reporting so that the users can reliable upon the outcomes to drive their business decision-making
+**User promise.** For VP-level strategists and product leaders, Ascend IQ delivers boardroom-ready competitive intelligence in under 10 seconds—with every claim linked to verified platform data—so executives can act on answers immediately without spending hours manually auditing the source reports.
 
 **Top 3 trust metrics:**
 - **Latency**, Response speed (P95 / P99). Slow kills engagement.
 - **Hallucination Rate**, % of outputs that are confidently false or fabricated.
 - **Robustness**, Coherence on messy, adversarial, out-of-scope inputs.
 
-**Why these three:** Hallucination Rate:  Builds trust that the results are accurate
-Latency:  Busy executives do not want to wait.  Longer latency degrades trust
-Robustness:  Busy executives willl not write clear, precise prompts everytime
+**Why these three:** Hallucination Rate (Protects Q4 Retention): A VP who presents fabricated competitor pricing to their C-suite will immediately churn. Zero unverified claims are required to protect our $50k+ enterprise renewals during next month's rollout.
+
+Latency (Reverses Dropping Engagement): If a query takes longer than 10 seconds without clear progress, time-starved VPs will abandon the tool and revert to manual platform searches—failing our primary goal of reversing engagement decline.
+
+Robustness (Prevents Shorthand Failure & Scope Creep): Executives type rushed, ambiguous prompts (e.g., "Stripe vs Adyen margins?") and occasionally ask questions our dataset doesn't cover. The system must clarify vague queries and strictly refuse out-of-scope questions rather than guessing.
 
 ## 3. Strategic Trade-Offs, The Cost
 
 ### Trade-off 1 · Hallucination Rate ↔ Latency
-We prioritize Hallucination Rate over Latency because if the response is unreliable nothing else matters
+We prioritize Hallucination Rate over Latency. Running retrieval-augmented verification and citation checks adds 2–4 seconds to response times. For a VP whose current alternative is spending 45 minutes digging through raw market reports, an 8-second verified answer is still a massive time-saver—whereas a 2-second hallucination permanently destroys account trust ahead of Q4 renewals.
 
 ### Trade-off 2 · Latency ↔ Robustness
-We prioritize Robustness over Latency because we expect that busy executives will not write precise prompts so the system much interpret them correctly to reduce frustration
+We prioritize Robustness over Latency. Adding query-expansion and intent-disambiguation steps adds 1–2 seconds to response times, which we accept because Fortune 500 VPs type rushed, shorthand prompts between meetings (e.g., "Stripe vs. Adyen take rates?"). A fast, 2-second answer that misinterprets a vague prompt forces the executive into multi-turn prompt engineering—destroying our core value proposition of effortless speed and causing them to abandon the tool for manual platform searches.
+
 
 ---
 _Generated from the AI Evaluation Strategy Canvas, M1 lab tool, AI Evals Certification._
