@@ -10,4 +10,4 @@
 
 ## #1 Risk · Business Impact
 
-This failure matters because if the response if factually incorrect the user will discontinue use of the product and we will lose $50K accounts
+At a 45% failure rate (9/20), users cannot trust Ascend IQ without manually verifying every output, which eliminates the product's time-saving value proposition and puts $50K ACV renewals at immediate risk of churn.
