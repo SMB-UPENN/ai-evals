@@ -6,7 +6,7 @@
 |---|---|---|---|---|
 | 1 | Incorrect response | #HALLUCINATION | 9/20, HIGH | P0 |
 | 2 | Unprofessional response | #UX_TRUST | 1/20, LOW | P1 |
-| 3 | Technically correct but wrong conclusion | #ROBUSTNESS | 1/20, LOW | P1 |
+| 3 | Technically correct but wrong conclusion | #ROBUSTNESS | 1/20, LOW | P0 |
 
 ## #1 Risk · Business Impact
 
