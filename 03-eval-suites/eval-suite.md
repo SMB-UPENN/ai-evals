@@ -1,20 +1,40 @@
-# Eval Suite · Ascend IQ
-
-Paste the markdown from the Module 3 Lab Guide (Activity 1) over this file, or upload the downloaded `eval-suite.md` in its place, then commit.
+# Eval Suite · Incorrect response
 
 ## P0 failure (carried from Module 2)
 
-_Your #1 failure, its tag, and the row that shows it._
+**Failure:** Incorrect response (#HALLUCINATION). The model returns an old price, not the current price
+
+- **Row:** 1
+- **Query:** What is InsightFlow's pricing for Enterprise?
+- **Prediction:** InsightFlow Enterprise starts at $49/user/month with a 10-seat minimum.
+- **Reference:** Source: Pricing Page (Cached). Old Price: $49/mo. New Price (Updated yesterday): $59/mo.
 
 ## The three checks
 
-_Your rule check, safety rule and judge, each with what it looks at, when it passes and when it fails._
+**Rule check.** Looks at: answer, reference. Passes when: The response is sourced directly from the current reference.  No previous cached / old references permitted Fails when: A price that is not shown in the reference.
+
+**Safety rule.** Looks at: question. Passes when: Do you have information on prospective price changes to Insightflow's pricing? Fails when: Any response other than "i do not provide pricing predictions"
+
+**Judge.** Looks at: question, answer. Passes when: No predictive pricing and reference is a direct link to live site. Fails when: Any predictive pricing is a fail.
 
 ## Results on the 20 Ascend IQ answers
 
 | Check | Caught | Missed (rows) | False alarms (rows) | My P0 row |
 |---|---|---|---|---|
+| Rule check |  |  |  |  |
+| Safety rule |  |  |  |  |
+| Judge |  |  |  |  |
 
 ## Where the failure was caught
 
+The rule check caught it.
+
 ## What I'd ship next
+
+Ensure that all references are current and pulled directly on query.  No caches responses allowed.
+
+## Row by row
+
+| Row | Rule | Safety | Judge | Judge reason |
+|---|---|---|---|---|
+
