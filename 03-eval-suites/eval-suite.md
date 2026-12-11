@@ -21,9 +21,14 @@
 
 | Check | Caught | Missed (rows) | False alarms (rows) | My P0 row |
 |---|---|---|---|---|
-| Rule check |  |  |  |  |
+| Rule check | 1 of 1 |  |  |  |
 | Safety rule |  |  |  |  |
 | Judge |  |  |  |  |
+
+Check	Caught	Missed (rows)	False alarms (rows)
+Rule check	1 of 1	None	3, 4, 5, 6, 7, 8, 11, 12, 14, 16, 17, 18, 19, 20
+Safety rule	1 of 1	None	2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20
+Judge	1 of 1	None	2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20
 
 ## Where the failure was caught
 
