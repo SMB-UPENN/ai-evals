@@ -9,7 +9,7 @@
 | 17 | Tone | Advisory | Release | Unprofessional tone |
 | 5 | Hallucination | Hard | Staging | Clear incorrect factual information |
 | 8 | Hallucination | Hard | Pull Request | Response was an opinion wtih no facts |
-| 3 | Latency | Advisory | Staging | Unclear that an extra 2.2 sec will impact engagement |
+| 3 | Latency | Soft | Staging | Unclear that an extra 2.2 sec will impact engagement |
 
 ## After the pushback
 
