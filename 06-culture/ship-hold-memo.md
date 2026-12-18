@@ -1,23 +1,25 @@
 # Ship-or-Hold Memo · Ascend IQ
 
-Paste the markdown from the Module 6 Lab Guide over this file, or upload the downloaded `ship-hold-memo.md` in its place, then commit.
-
-> **Decision:** _SHIP or HOLD_
+> **Decision:** HOLD
 
 ## The Answer
 
-_Your call and the reason for it, in one sentence._
+We need to hold this release as the hallucination rate of 45% is unacceptable.
 
 ## The Arguments
 
-### 1. _Main point_
+### 1. Output reliability
 
-_Evidence: the number from your repo that proves it._
+Evidence: 45% Hallucination rate
 
-### 2. _Main point_
+### 2. Insufficent Eval Coverage
 
-_Evidence: the number from your repo that proves it._
+Evidence: Only one specific type of hallucination (incorrect reference) being caught
+
+### 3. AscendIQ is a new product
+
+Evidence: Brand damage if the product is obviously deficient
 
 ## Next Step · Decision Needed
 
-_What you need the CPO to approve, and by when._
+Approve holding the release until we get the hallucination rate below 5% and all the major types of hallucination are caught and before presenting to the customer.  Review again in 4-weeks.
